@@ -1,0 +1,6 @@
+{
+  "name": "WelcomCafe Oceanic Restaurant",
+  "description": "Official digital ordering, table-ready menu, delivery tracking, and restaurant management platform for WelcomCafe Oceanic Restaurant at WelcomHotel Devee Grand Bay, Visakhapatnam.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
